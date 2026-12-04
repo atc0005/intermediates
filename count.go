@@ -3,8 +3,8 @@
 package intermediates
 
 const (
-	expectedCountPublicAllIntermediateCerts           = 2464
-	expectedCountPublicAllIntermediateCertsHashes     = 2464
+	expectedCountPublicAllIntermediateCerts           = 2465
+	expectedCountPublicAllIntermediateCertsHashes     = 2465
 	expectedCountMozillaIntermediateCertsReport       = 1701
 	expectedCountMozillaIntermediateCertsReportHashes = 1701
 	expectedCountPublicIntermediateCertsRevoked       = 3095
