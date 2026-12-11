@@ -7,6 +7,6 @@ const (
 	expectedCountPublicAllIntermediateCertsHashes     = 2491
 	expectedCountMozillaIntermediateCertsReport       = 1729
 	expectedCountMozillaIntermediateCertsReportHashes = 1729
-	expectedCountPublicIntermediateCertsRevoked       = 3114
-	expectedCountPublicIntermediateCertsRevokedHashes = 3136
+	expectedCountPublicIntermediateCertsRevoked       = 3116
+	expectedCountPublicIntermediateCertsRevokedHashes = 3138
 )
